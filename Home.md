@@ -6,3 +6,5 @@ Welcome to the Kinectronics wiki! Here you will find advanced and deeper informa
 - [Classes]()
 - [Devices' libraries]()
 - [Graphic User Interface]()
+- [Example Apps]()
+- [References]()
