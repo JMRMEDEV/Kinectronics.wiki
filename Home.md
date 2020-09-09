@@ -4,7 +4,8 @@ Welcome to the Kinectronics wiki! Here you will find advanced and deeper informa
 
 - [Supported Devices]()
 - [Classes]()
-- [Devices' libraries]()
+- [Devices' Libraries]()
+- [Gesture Databases]()
 - [Graphic User Interface]()
 - [Example Apps]()
 - [References]()
