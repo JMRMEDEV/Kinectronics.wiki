@@ -11,7 +11,7 @@ So far, the officially supported gesture databases are the following:
 Defined as **KinectronicsDefaultGestureDatabase.cs** at [Kinectronics/GestureDataBases](https://github.com/JMRMEDEV/Kinectronics/tree/master/Kinectronics/GestureDataBases)
 
 - **State:** Stable.
-- **Gestures supported:** 12.
+- **Support Gestures:** 12.
 - **Uses Upper Boddy:** Yes.
 - **Uses Lower Boddy:** No.
 - **Uses Hand State:** Yes.
