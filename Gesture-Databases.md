@@ -2,7 +2,7 @@ Please, take as reference for the gesture databases' the **Kinect v2 joint track
 
 ![jointtrackingsystem](https://github.com/JMRMEDEV/Kinectronics/blob/master/RepositoryMedia/Joints.png)
 
-**Note:** Plase pay attention to the orientation of the human diagram. In the image used as reference to locate the location of the left and right sides of the body are human-like. However, for matter of a better illustration, the images used for examples of the gestures are mirror-oriented. Also, for the matter of development, consider the reference frame.
+**Note:** Plase pay attention to the orientation of the human diagram. In the image used as reference to locate the left and right sides of the body are human-like. However, for matter of a better illustration, the images used for examples of the gestures are mirror-oriented. Also, for the matter of development, consider the reference frame.
 
 So far, the officially supported gesture databases are the following:
 
